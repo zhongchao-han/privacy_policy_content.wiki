@@ -2,7 +2,7 @@
 
 **Last Updated: July 22, 2025**
 
-This Privacy Policy describes how [Your Company Name] ("we," "us," or "our") collects, uses, and discloses your information when you use our website [Your Website URL] (the "Service").
+This Privacy Policy describes how Veritas Digital ("we," "us," or "our") collects, uses, and discloses your information when you use our website Veritas Digital (the "Service").
 
 ---
 
@@ -60,7 +60,7 @@ We use the collected data for various purposes:
 We may disclose your Personal Data in the good faith belief that such action is necessary to:
 
 * To comply with a legal obligation
-* To protect and defend the rights or property of [Your Company Name]
+* To protect and defend the rights or property of Veritas Digital
 * To prevent or investigate possible wrongdoing in connection with the Service
 * To protect the personal safety of users of the Service or the public
 * To protect against legal liability
@@ -111,6 +111,4 @@ You are advised to review this Privacy Policy periodically for any changes. Chan
 
 If you have any questions about this Privacy Policy, please contact us:
 
-* By email: [Your Email Address]
-* By visiting this page on our website: [Link to your Contact Us page]
-* By phone number: [Your Phone Number]
+* By email: hanerlv@hotmail.com
