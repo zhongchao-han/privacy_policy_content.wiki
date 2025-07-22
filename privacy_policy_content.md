@@ -1,114 +1,99 @@
-# Privacy Policy
+Privacy Policy for Markup Language Converter
+This Privacy Policy applies to your use of Markup Language Converter, an application provided by Veritas Digital ("we" or "our"). We are committed to protecting your privacy and handling your personal information responsibly.
 
-**Last Updated: July 22, 2025**
+Information We Collect
+We may collect the following types of information based on how you use this application:
 
-This Privacy Policy describes how Veritas Digital ("we," "us," or "our") collects, uses, and discloses your information when you use our website Veritas Digital (the "Service").
+Non-Personally Identifiable Information: This type of information cannot directly identify you personally. We may collect:
 
----
+Device Information: Including device model, operating system version, unique device identifiers (e.g., advertising ID), IP address, and language settings. This information helps us optimize app performance and user experience.
 
-## 1. Information We Collect
+Usage Data: Information about how you interact with this app, such as the features you use, screens you visit, session duration, and errors encountered. This data is used to analyze app usage trends so we can improve features and fix issues.
 
-We collect various types of information for different purposes to provide and improve our Service to you.
+Anonymized or Aggregated Data: We may anonymize or aggregate the above information so that it can no longer be linked to any specific individual. This data is used for statistical analysis and research purposes.
 
-### Personal Data
+Personally Identifiable Information (P.I.I.): Generally, Markup Language Converter does not collect any Personally Identifiable Information unless:
 
-While using our Service, we may ask you to provide us with certain personally identifiable information that can be used to contact or identify you ("Personal Data"). Personal Data may include, but is not limited to:
+Information You Explicitly Provide: If this app includes features like user registration, account creation, or requires you to input personal information (e.g., contact us forms, user-submitted content), we may collect information you voluntarily provide, such as:
 
-* Email address
-* First name and last name
-* Phone number
-* Address, State, Province, ZIP/Postal code, City
-* Cookies and Usage Data
+Name
 
-### Usage Data
+Email address
 
-We may also collect information on how the Service is accessed and used ("Usage Data"). This Usage Data may include information such as your computer's Internet Protocol address (e.g., IP address), browser type, browser version, the pages of our Service that you visit, the time and date of your visit, the time spent on those pages, unique device identifiers and other diagnostic data.
+User-generated content (e.g., comments, ratings, images – please specify what type of content)
 
-### Tracking & Cookies Data
+Through Third-Party Services: If this app integrates any third-party services (e.g., ad SDKs, analytics tools, social media logins), these third-party services may collect personal information according to their own privacy policies. Please refer to the "Third-Party Services" section for more details.
 
-We use cookies and similar tracking technologies to track the activity on our Service and hold certain information.
+How We Use Your Information
+The information we collect is used for the following purposes:
 
-Cookies are files with a small amount of data which may include an anonymous unique identifier. Cookies are sent to your browser from a website and stored on your device. Tracking technologies also used are beacons, tags, and scripts to collect and track information and to improve and analyze our Service.
+To Provide and Maintain This Application: To run the core functionalities of this app and ensure its proper operation.
 
-You can instruct your browser to refuse all cookies or to indicate when a cookie is being sent. However, if you do not accept cookies, you may not be able to use some portions of our Service.
+To Improve and Optimize This Application: To analyze usage data to identify trends, improve features, fix bugs, and enhance the user experience.
 
-Examples of Cookies we use:
+To Personalize Your Experience: If applicable (e.g., to provide relevant content or recommendations based on your usage preferences).
 
-* **Session Cookies:** We use Session Cookies to operate our Service.
-* **Preference Cookies:** We use Preference Cookies to remember your preferences and various settings.
-* **Security Cookies:** We use Security Cookies for security purposes.
+To Provide Customer Support: To respond to your inquiries, offer technical support, and resolve issues you may encounter.
 
----
+To Send Important Notices: Such as app updates, changes to terms of service, or security alerts (if applicable).
 
-## 2. How We Use Your Information
+For Marketing and Promotion: If you opt-in to receive such information, we may send you marketing communications (please explicitly state how to opt-out here).
 
-We use the collected data for various purposes:
+To Fulfill Legal Obligations: To comply with applicable laws, regulations, legal processes, or government requests.
 
-* To provide and maintain our Service
-* To notify you about changes to our Service
-* To allow you to participate in interactive features of our Service when you choose to do so
-* To provide customer support
-* To gather analysis or valuable information so that we can improve our Service
-* To monitor the usage of our Service
-* To detect, prevent and address technical issues
-* To provide you with news, special offers and general information about other goods, services and events which we offer that are similar to those that you have already purchased or enquired about unless you have opted not to receive such information
+To Enforce Our Terms and Conditions: To protect our rights, privacy, safety, or property, and that of our users or the public.
 
----
+Information Sharing and Disclosure
+We do not sell your personal information. We may share your information in the following circumstances:
 
-## 3. Disclosure of Your Information
+Service Providers: We may share information with third-party service providers who assist us in operating the app and providing services (e.g., data analytics, hosting, customer support). These service providers are authorized to use your information only as necessary to provide these services to us and are bound by contractual obligations to protect your information.
 
-We may disclose your Personal Data in the good faith belief that such action is necessary to:
+Legal Requirements and Enforcement: We may disclose your information in situations where required by law (e.g., subpoenas, court orders), to respond to government requests, to enforce our policies, or to protect our rights, property, or safety.
 
-* To comply with a legal obligation
-* To protect and defend the rights or property of Veritas Digital
-* To prevent or investigate possible wrongdoing in connection with the Service
-* To protect the personal safety of users of the Service or the public
-* To protect against legal liability
+Business Transfers: If we are involved in a merger, acquisition, asset sale, or reorganization, your information may be transferred as part of that transaction. We will notify you before such a transaction occurs and ensure that your information continues to be protected by this Privacy Policy.
 
----
+With Your Consent: We may share your information with third parties when we have your explicit consent to do so.
 
-## 4. Security of Your Information
+Anonymized or Aggregated Information: We may share anonymized or aggregated information that cannot identify you personally with third parties for research, marketing, analytics, or other purposes.
 
-The security of your data is important to us, but remember that no method of transmission over the Internet, or method of electronic storage is 100% secure. While we strive to use commercially acceptable means to protect your Personal Data, we cannot guarantee its absolute security.
+Third-Party Services
+This application may integrate or link to third-party services, such as:
 
----
+Ad SDKs: These services may collect data to provide personalized advertisements. Please refer to their respective privacy policies to understand their data collection and usage practices.
 
-## 5. Service Providers
+Analytics Tools: These tools help us understand app usage.
 
-We may employ third party companies and individuals to facilitate our Service ("Service Providers"), to provide the Service on our behalf, to perform Service-related services or to assist us in analyzing how our Service is used.
+Social Media Integrations: For example, Facebook and Twitter sharing functionalities.
 
-These third parties have access to your Personal Data only to perform these tasks on our behalf and are obligated not to disclose or use it for any other purpose.
+In-App Purchases: For example, the Microsoft Store payment platform.
 
----
+These third-party services have their own privacy policies, and we are not responsible for their data practices. We encourage you to review their privacy policies for more information.
 
-## 6. Links to Other Sites
+Your Choices and Rights
+You may have the following rights, depending on your jurisdiction:
 
-Our Service may contain links to other sites that are not operated by us. If you click on a third party link, you will be directed to that third party's site. We strongly advise you to review the Privacy Policy of every site you visit.
+Access and Correction: You may have the right to access the personal information we hold about you and request corrections.
 
-We have no control over and assume no responsibility for the content, privacy policies or practices of any third party sites or services.
+Deletion: You may have the right to request the deletion of your personal information.
 
----
+Withdraw Consent: If our processing of your information is based on your consent, you have the right to withdraw your consent at any time.
 
-## 7. Children's Privacy
+Opt-Out of Marketing: You can choose to stop receiving our marketing communications through the app settings or by using the unsubscribe link in our marketing emails.
 
-Our Service does not address anyone under the age of 18 ("Children").
+Device Permissions: You can manage the app's access to certain permissions, such as location services, camera, or microphone, through your device's settings.
 
-We do not knowingly collect personally identifiable information from anyone under the age of 18. If you are a parent or guardian and you are aware that your Children has provided us with Personal Data, please contact us. If we become aware that we have collected Personal Data from children without verification of parental consent, we take steps to remove that information from our servers.
+To exercise your rights, please contact us using the contact information provided at the end of this Privacy Policy.
 
----
+Data Security
+We implement reasonable security measures (including technical and organizational measures) to protect the confidentiality, integrity, and availability of your information from unauthorized access, use, disclosure, alteration, or destruction. However, no method of transmission over the internet or electronic storage is 100% secure, and we cannot guarantee absolute security.
 
-## 8. Changes to This Privacy Policy
+Changes to This Privacy Policy
+We may update this Privacy Policy from time to time. Any changes will be posted on this page, and we encourage you to review this Privacy Policy periodically for any updates.
 
-We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page.
+Contact Us
+If you have any questions or concerns about this Privacy Policy or our privacy practices, please contact us at:
 
-We will let you know via email and/or a prominent notice on our Service, prior to the change becoming effective and update the "last updated" date at the top of this Privacy Policy.
+Veritas Digital
+hanerlv@hotmail.com
 
-You are advised to review this Privacy Policy periodically for any changes. Changes to this Privacy Policy are effective when they are posted on this page.
-
----
-
-## 9. Contact Us
-
-If you have any questions about this Privacy Policy, please contact us:
-
-* By email: hanerlv@hotmail.com
+Effective Date: July 22, 2025
